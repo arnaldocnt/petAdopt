@@ -1,0 +1,20 @@
+.header {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    height: 15vh;
+
+
+    .button {
+        background-color: #F97415;
+        color: #ffffff;
+        padding: 1rem;
+        font-size: 1.25rem;
+        border-radius: 10px;
+        font-weight: 700;
+        border: none;
+        cursor: pointer;
+    }
+}

@@ -1,0 +1,71 @@
+.section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+
+    .conteudoPrincipal {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        max-width: 950px;
+        width: 100%;
+
+        .texto {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+            .titulo {
+                color: #f97415;
+                font-weight: 700;
+                font-size: 52px;
+                margin: 0;
+            }
+
+            .descricao {
+                font-size: 18px;
+                color: #333;
+                line-height: 1.5;
+                margin: 0;
+            }
+        }
+
+        .fotoDestaque {
+            width: 480px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+    }
+
+    .galeriaPerfis {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+
+        .perfil {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+            &:hover {
+                transform: scale(1.08);
+            }
+
+            
+            &.ativo {
+                box-shadow: 0 0 0 3px #f97415; 
+            }
+        }
+    }
+}
